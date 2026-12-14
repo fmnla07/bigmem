@@ -280,49 +280,74 @@ function App() {
             <p className="section-note max-w-sm text-sm leading-6 sm:text-right">Get a first look at the upcoming BigMem event.</p>
           </div>
 
-          <article className="event-card grid overflow-hidden rounded-[24px] md:grid-cols-[0.8fr_1.2fr]">
-            <a
-              className="event-image group relative min-h-[360px] overflow-hidden md:min-h-[620px]"
-              href="#upcoming-event-video"
-              aria-label="Jump to the DJ Essential event teaser"
-            >
-              <img
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]"
-                src="/DP2.jpg"
-                alt="DJ Essential live in Luton, December 26th, at Webs N Roots"
-              />
-              <div className="event-image-shade absolute inset-0" />
-              <span className="event-stamp absolute left-5 top-5 rounded-full px-3 py-2 text-[10px] font-bold uppercase tracking-[0.14em]">UPCOMING EVENT · DEC 26</span>
-            </a>
-            <div className="event-details flex flex-col justify-center p-7 sm:p-10 md:p-12">
-              <p className="eyebrow mb-4">PREMIUM PARTY TOUR</p>
-              <h3 className="mb-4 text-3xl font-black uppercase leading-[1.05] tracking-[-0.05em] sm:text-5xl">DJ Essential<br />Live in Luton</h3>
-              <p className="event-copy max-w-lg text-sm leading-7 sm:text-base">
-                Join BigMem for a night with DJ Essential, live at Webs N Roots. The event poster and teaser are right here.
-              </p>
-              <div className="event-meta mt-7 grid max-w-md grid-cols-2 gap-4 border-t border-[var(--line)] pt-5">
-                <div><p className="meta-label">DATE &amp; TIME</p><p className="mt-1 text-sm font-semibold">December 26 · 9 PM</p></div>
-                <div><p className="meta-label">VENUE</p><p className="mt-1 text-sm font-semibold">Webs N Roots, LU1 2EP</p></div>
+          <div className="space-y-8">
+            <article className="event-card grid overflow-hidden rounded-[24px] md:grid-cols-[0.8fr_1.2fr]">
+              <div className="event-image relative min-h-[360px] overflow-hidden md:min-h-[620px]">
+                <img
+                  className="absolute inset-0 h-full w-full object-cover"
+                  src="/DP3.jpg"
+                  alt="Private Pyjamas Christmas Party poster for Friday December 18"
+                />
+                <div className="event-image-shade absolute inset-0" />
+                <span className="event-stamp absolute left-5 top-5 rounded-full px-3 py-2 text-[10px] font-bold uppercase tracking-[0.14em]">UPCOMING EVENT · DEC 18</span>
               </div>
-              <a className="button-primary mt-7 inline-flex items-center gap-2 self-start rounded-full px-5 py-3 text-sm font-bold" href="#upcoming-event-video">
-                Watch the event teaser <ArrowIcon />
+              <div className="event-details flex flex-col justify-center p-7 sm:p-10 md:p-12">
+                <p className="eyebrow mb-4">CHRISTMAS PARTY</p>
+                <h3 className="mb-4 text-3xl font-black uppercase leading-[1.05] tracking-[-0.05em] sm:text-5xl">Private Pyjamas<br />Christmas Party</h3>
+                <p className="event-copy max-w-lg text-sm leading-7 sm:text-base">
+                  Celebrate the festive season at Private Pyjamas Party, hosted by BigMem.
+                </p>
+                <div className="event-meta mt-7 grid max-w-md grid-cols-2 gap-4 border-t border-[var(--line)] pt-5">
+                  <div><p className="meta-label">DATE</p><p className="mt-1 text-sm font-semibold">Friday, December 18</p></div>
+                  <div><p className="meta-label">ENTRY</p><p className="mt-1 text-sm font-semibold">Strictly by invitation</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article className="event-card grid overflow-hidden rounded-[24px] md:grid-cols-[0.8fr_1.2fr]">
+              <a
+                className="event-image group relative min-h-[360px] overflow-hidden md:min-h-[620px]"
+                href="#upcoming-event-video"
+                aria-label="Jump to the DJ Essential event teaser"
+              >
+                <img
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]"
+                  src="/DP2.jpg"
+                  alt="DJ Essential live in Luton, December 26th, at Webs N Roots"
+                />
+                <div className="event-image-shade absolute inset-0" />
+                <span className="event-stamp absolute left-5 top-5 rounded-full px-3 py-2 text-[10px] font-bold uppercase tracking-[0.14em]">UPCOMING EVENT · DEC 26</span>
               </a>
-              <div className="mt-8 overflow-hidden rounded-2xl border border-[var(--line)] bg-black">
-                <video
-                  className="block aspect-video w-full object-contain"
-                  controls
-                  playsInline
-                  preload="metadata"
-                  poster="/DP2.jpg"
-                  src="/videos/vid2.mp4"
-                  id="upcoming-event-video"
-                  aria-label="DJ Essential live in Luton event teaser"
-                >
-                  Your browser does not support the video element.
-                </video>
+              <div className="event-details flex flex-col justify-center p-7 sm:p-10 md:p-12">
+                <p className="eyebrow mb-4">PREMIUM PARTY TOUR</p>
+                <h3 className="mb-4 text-3xl font-black uppercase leading-[1.05] tracking-[-0.05em] sm:text-5xl">DJ Essential<br />Live in Luton</h3>
+                <p className="event-copy max-w-lg text-sm leading-7 sm:text-base">
+                  Join BigMem for a night with DJ Essential, live at Webs N Roots. The event poster and teaser are right here.
+                </p>
+                <div className="event-meta mt-7 grid max-w-md grid-cols-2 gap-4 border-t border-[var(--line)] pt-5">
+                  <div><p className="meta-label">DATE &amp; TIME</p><p className="mt-1 text-sm font-semibold">December 26 · 9 PM</p></div>
+                  <div><p className="meta-label">VENUE</p><p className="mt-1 text-sm font-semibold">Webs N Roots, LU1 2EP</p></div>
+                </div>
+                <a className="button-primary mt-7 inline-flex items-center gap-2 self-start rounded-full px-5 py-3 text-sm font-bold" href="#upcoming-event-video">
+                  Watch the event teaser <ArrowIcon />
+                </a>
+                <div className="mt-8 overflow-hidden rounded-2xl border border-[var(--line)] bg-black">
+                  <video
+                    className="block aspect-video w-full object-contain"
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster="/DP2.jpg"
+                    src="/videos/vid2.mp4"
+                    id="upcoming-event-video"
+                    aria-label="DJ Essential live in Luton event teaser"
+                  >
+                    Your browser does not support the video element.
+                  </video>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
+          </div>
         </section>
 
         <section className="contact-section mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-24" id="contact">
